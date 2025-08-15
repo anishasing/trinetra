@@ -9,14 +9,14 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center hero-pattern">
+    <section id="home" className="relative min-h-screen flex items-center hero-pattern" style={{ backgroundColor: '#F4C2C2' }}>
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat" 
         style={{
           backgroundImage: `url(${backgroundImage})`
         }}
       >
-        <div className="absolute inset-0 bg-burgundy/40"></div>
+        <div className="absolute inset-0 bg-black/30"></div>
       </div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
