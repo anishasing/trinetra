@@ -1,6 +1,6 @@
 # Overview
 
-This is a full-stack React application for Trinetra Couture, a fashion boutique website in Pune. The application features a modern single-page design showcasing the boutique's collections, services, and contact information. It includes sections for hero content, about information, gallery with filterable categories, Instagram integration, and a contact form for customer inquiries.
+This is a full-stack React application for Trinetra Couture, a traditional saree and suit shop in Pune. The application features a modern single-page design showcasing the shop's collections of traditional sarees and suits for ladies only. It includes sections for hero content, about information, gallery with filterable categories for sarees and suits, Instagram integration, and a contact form for customer inquiries.
 
 # User Preferences
 
