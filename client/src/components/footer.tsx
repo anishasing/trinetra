@@ -23,7 +23,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-white/70 mb-4" data-testid="text-footer-description">
-              Where tradition meets elegance in every weave. Experience the finest collection of traditional sarees at our Pune boutique.
+              Where tradition meets elegance in every weave. Experience the finest collection of traditional sarees and suits at our Pune boutique.
             </p>
             <div className="flex space-x-4">
               <a 

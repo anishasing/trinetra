@@ -10,10 +10,10 @@ export default function AboutSection() {
               About Trinetra Couture
             </h2>
             <p className="text-lg text-charcoal/80 mb-6 leading-relaxed" data-testid="text-about-description-1">
-              At Trinetra Couture, we believe that traditional sarees are an art form that speaks to the soul. Our boutique in Pune has been a destination for discerning ladies who appreciate the finest in traditional Indian sarees and authentic craftsmanship.
+              At Trinetra Couture, we believe that traditional sarees and suits are an art form that speaks to the soul. Our boutique in Pune has been a destination for discerning ladies who appreciate the finest in traditional Indian wear and authentic craftsmanship.
             </p>
             <p className="text-lg text-charcoal/80 mb-8 leading-relaxed" data-testid="text-about-description-2">
-              Each saree in our collection is carefully curated from master weavers across India. From handwoven silk to pure cotton handloom, we ensure that every saree tells a story of Indian heritage, tradition, and timeless elegance.
+              Each piece in our collection is carefully curated from master weavers and designers across India. From handwoven silk sarees to elegant Anarkali suits, we ensure that every garment tells a story of Indian heritage, tradition, and timeless elegance.
             </p>
             
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">

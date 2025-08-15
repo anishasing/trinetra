@@ -24,10 +24,10 @@ export default function HeroSection() {
             <span className="font-script text-gold text-4xl md:text-6xl">Couture</span>
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-8 font-light">
-            Ladies Only Traditional Sarees
+            Ladies Only Traditional Sarees & Suits
           </p>
           <p className="text-lg text-white/80 mb-12 max-w-2xl mx-auto">
-            Discover exquisite traditional sarees crafted with precision and passion. Located in the heart of Pune, we specialize in authentic handwoven sarees for the modern Indian woman.
+            Discover exquisite traditional sarees and suits crafted with precision and passion. Located in the heart of Pune, we specialize in authentic handwoven sarees and elegant suit sets for the modern Indian woman.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -36,7 +36,7 @@ export default function HeroSection() {
               className="gold-gradient text-charcoal px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg transition-all transform hover:scale-105"
               data-testid="button-explore-collection"
             >
-              Explore Saree Collection
+              Explore Collection
             </button>
             <button 
               onClick={() => scrollToSection('contact')}

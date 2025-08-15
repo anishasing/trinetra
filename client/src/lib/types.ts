@@ -93,5 +93,33 @@ export const galleryItems: GalleryItem[] = [
     category: "silk",
     imageUrl: "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
     description: "Handwoven Tussar Silk"
+  },
+  {
+    id: "9",
+    title: "Elegant Anarkali Suit",
+    category: "suits",
+    imageUrl: "https://images.unsplash.com/photo-1583391733956-6c78276477e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Traditional Anarkali Suit Set"
+  },
+  {
+    id: "10",
+    title: "Punjabi Patiala Suit",
+    category: "suits",
+    imageUrl: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Classic Patiala Suit"
+  },
+  {
+    id: "11",
+    title: "Designer Palazzo Suit",
+    category: "suits",
+    imageUrl: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Modern Palazzo Suit Set"
+  },
+  {
+    id: "12",
+    title: "Traditional Churidar",
+    category: "suits",
+    imageUrl: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Classic Churidar Suit"
   }
 ];

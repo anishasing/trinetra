@@ -5,10 +5,11 @@ export default function GallerySection() {
   const [selectedCategory, setSelectedCategory] = useState("all");
 
   const categories = [
-    { id: "all", label: "All Sarees" },
+    { id: "all", label: "All Collection" },
     { id: "silk", label: "Silk Sarees" },
     { id: "cotton", label: "Cotton Sarees" },
-    { id: "bridal", label: "Bridal Sarees" },
+    { id: "suits", label: "Traditional Suits" },
+    { id: "bridal", label: "Bridal Wear" },
     { id: "chiffon", label: "Chiffon Sarees" },
     { id: "georgette", label: "Georgette Sarees" }
   ];
@@ -29,10 +30,10 @@ export default function GallerySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-playfair text-4xl md:text-5xl font-bold text-burgundy mb-6" data-testid="text-gallery-title">
-            Our Traditional Saree Collection
+            Our Traditional Collection
           </h2>
           <p className="text-xl text-charcoal/70 max-w-3xl mx-auto" data-testid="text-gallery-description">
-            Discover our carefully curated selection of traditional sarees, each piece handwoven to perfection and designed to celebrate the timeless beauty of Indian heritage.
+            Discover our carefully curated selection of traditional sarees and suits, each piece handwoven to perfection and designed to celebrate the timeless beauty of Indian heritage.
           </p>
         </div>
 
