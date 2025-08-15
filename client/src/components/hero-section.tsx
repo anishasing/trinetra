@@ -19,8 +19,9 @@ export default function HeroSection() {
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-4xl mx-auto">
-          <h1 className="font-playfair text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-            Trinetra <span className="text-gold">Couture</span>
+          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            <span className="font-crimson tracking-wider">TRINETRA</span>{" "}
+            <span className="font-script text-gold text-4xl md:text-6xl">Couture</span>
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-8 font-light">
             Ladies Only Traditional Sarees

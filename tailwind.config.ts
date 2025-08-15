@@ -75,6 +75,8 @@ export default {
         mono: ["var(--font-mono)"],
         playfair: ["var(--font-playfair)"],
         inter: ["var(--font-inter)"],
+        crimson: ["var(--font-crimson)"],
+        script: ["var(--font-script)"],
       },
       keyframes: {
         "accordion-down": {

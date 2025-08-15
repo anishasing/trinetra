@@ -1,4 +1,5 @@
 import { businessInfo } from "@/lib/types";
+import logoImage from "@assets/file_00000000cd9861f7bc803cdd93c55568_1755244374304.png";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -13,9 +14,14 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <h3 className="font-playfair text-2xl font-bold text-gold mb-4" data-testid="text-footer-brand">
-              Trinetra Couture
-            </h3>
+            <div className="mb-4">
+              <img 
+                src={logoImage} 
+                alt="Trinetra Couture Logo" 
+                className="h-16 w-auto"
+                data-testid="footer-logo-image"
+              />
+            </div>
             <p className="text-white/70 mb-4" data-testid="text-footer-description">
               Where tradition meets elegance in every weave. Experience the finest collection of traditional sarees at our Pune boutique.
             </p>

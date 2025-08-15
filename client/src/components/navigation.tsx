@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
+import logoImage from "@assets/file_00000000cd9861f7bc803cdd93c55568_1755244374304.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -19,9 +20,14 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0">
             <Link href="/">
-              <h1 className="font-playfair text-2xl font-bold text-burgundy cursor-pointer">
-                Trinetra Couture
-              </h1>
+              <div className="cursor-pointer flex items-center">
+                <img 
+                  src={logoImage} 
+                  alt="Trinetra Couture Logo" 
+                  className="h-12 w-auto"
+                  data-testid="logo-image"
+                />
+              </div>
             </Link>
           </div>
           
