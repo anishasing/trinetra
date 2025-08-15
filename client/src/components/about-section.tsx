@@ -10,10 +10,10 @@ export default function AboutSection() {
               About Trinetra Couture
             </h2>
             <p className="text-lg text-charcoal/80 mb-6 leading-relaxed" data-testid="text-about-description-1">
-              At Trinetra Couture, we believe that fashion is an art form that speaks to the soul. Our boutique in Pune has been a destination for discerning individuals who appreciate the finest in couture fashion and personalized styling.
+              At Trinetra Couture, we believe that traditional sarees are an art form that speaks to the soul. Our boutique in Pune has been a destination for discerning ladies who appreciate the finest in traditional Indian sarees and authentic craftsmanship.
             </p>
             <p className="text-lg text-charcoal/80 mb-8 leading-relaxed" data-testid="text-about-description-2">
-              Each piece in our collection is carefully curated to reflect contemporary trends while honoring timeless elegance. From exquisite fabrics to impeccable craftsmanship, we ensure that every garment tells a story of sophistication and style.
+              Each saree in our collection is carefully curated from master weavers across India. From handwoven silk to pure cotton handloom, we ensure that every saree tells a story of Indian heritage, tradition, and timeless elegance.
             </p>
             
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
@@ -22,14 +22,14 @@ export default function AboutSection() {
                   <i className="fas fa-crown text-gold text-2xl"></i>
                 </div>
                 <h3 className="font-semibold text-charcoal mb-2">Premium Quality</h3>
-                <p className="text-sm text-charcoal/70">Finest fabrics and materials</p>
+                <p className="text-sm text-charcoal/70">Authentic handwoven sarees</p>
               </div>
               <div className="text-center" data-testid="feature-custom-design">
                 <div className="w-16 h-16 bg-burgundy rounded-full flex items-center justify-center mx-auto mb-4">
                   <i className="fas fa-palette text-gold text-2xl"></i>
                 </div>
-                <h3 className="font-semibold text-charcoal mb-2">Custom Design</h3>
-                <p className="text-sm text-charcoal/70">Personalized styling services</p>
+                <h3 className="font-semibold text-charcoal mb-2">Traditional Craft</h3>
+                <p className="text-sm text-charcoal/70">Master weaver collections</p>
               </div>
               <div className="text-center" data-testid="feature-passionate-craft">
                 <div className="w-16 h-16 bg-burgundy rounded-full flex items-center justify-center mx-auto mb-4">

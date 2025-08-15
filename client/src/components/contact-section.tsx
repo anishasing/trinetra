@@ -220,10 +220,10 @@ export default function ContactSection() {
                     <SelectValue placeholder="Select a service" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="personal-shopping">Personal Shopping Consultation</SelectItem>
-                    <SelectItem value="custom-couture">Custom Couture Design</SelectItem>
-                    <SelectItem value="bridal-styling">Bridal Styling</SelectItem>
-                    <SelectItem value="wardrobe-makeover">Wardrobe Makeover</SelectItem>
+                    <SelectItem value="saree-consultation">Saree Selection Consultation</SelectItem>
+                    <SelectItem value="bridal-sarees">Bridal Saree Collection</SelectItem>
+                    <SelectItem value="silk-sarees">Premium Silk Sarees</SelectItem>
+                    <SelectItem value="custom-blouse">Custom Blouse Stitching</SelectItem>
                     <SelectItem value="general-inquiry">General Inquiry</SelectItem>
                   </SelectContent>
                 </Select>
@@ -235,7 +235,7 @@ export default function ContactSection() {
                   id="message"
                   {...form.register("message")}
                   rows={4}
-                  placeholder="Tell us about your style preferences and requirements..."
+                  placeholder="Tell us about your saree preferences, occasion, and requirements..."
                   className="resize-none"
                   data-testid="textarea-message"
                 />

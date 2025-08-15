@@ -40,44 +40,58 @@ export const businessInfo: BusinessInfo = {
 export const galleryItems: GalleryItem[] = [
   {
     id: "1",
-    title: "Midnight Elegance",
-    category: "evening",
-    imageUrl: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Evening Gown"
+    title: "Royal Banarasi Silk",
+    category: "silk",
+    imageUrl: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Handwoven Banarasi Silk Saree"
   },
   {
     id: "2",
-    title: "Eternal Romance",
+    title: "Bridal Kanjeevaram",
     category: "bridal",
-    imageUrl: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Bridal Collection"
+    imageUrl: "https://images.unsplash.com/photo-1583391733956-6c78276477e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Traditional Kanjeevaram Bridal Saree"
   },
   {
     id: "3",
-    title: "Urban Sophistication",
-    category: "casual",
-    imageUrl: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Casual Couture"
+    title: "Cotton Handloom",
+    category: "cotton",
+    imageUrl: "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Pure Cotton Handloom Saree"
   },
   {
     id: "4",
-    title: "Golden Accents",
-    category: "accessories",
-    imageUrl: "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Accessories"
+    title: "Elegant Chiffon",
+    category: "chiffon",
+    imageUrl: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Designer Chiffon Saree"
   },
   {
     id: "5",
-    title: "Cocktail Dreams",
-    category: "evening",
+    title: "Festive Georgette",
+    category: "georgette",
     imageUrl: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Evening Wear"
+    description: "Party Wear Georgette Saree"
   },
   {
     id: "6",
-    title: "Timeless Grace",
-    category: "formal",
+    title: "Traditional Patola",
+    category: "silk",
     imageUrl: "https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
-    description: "Formal Collection"
+    description: "Authentic Patola Silk Saree"
+  },
+  {
+    id: "7",
+    title: "Mysore Silk Elegance",
+    category: "silk",
+    imageUrl: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Pure Mysore Silk Saree"
+  },
+  {
+    id: "8",
+    title: "Tussar Silk Beauty",
+    category: "silk",
+    imageUrl: "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=533",
+    description: "Handwoven Tussar Silk"
   }
 ];
