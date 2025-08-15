@@ -1,0 +1,52 @@
+export default function HeroSection() {
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <section id="home" className="relative min-h-screen flex items-center hero-pattern">
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat" 
+        style={{
+          backgroundImage: "url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"
+        }}
+      >
+        <div className="absolute inset-0 bg-burgundy/40"></div>
+      </div>
+      
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-4xl mx-auto">
+          <h1 className="font-playfair text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            Trinetra <span className="text-gold">Couture</span>
+          </h1>
+          <p className="text-xl md:text-2xl text-white/90 mb-8 font-light">
+            Where Elegance Meets Artistry in Every Stitch
+          </p>
+          <p className="text-lg text-white/80 mb-12 max-w-2xl mx-auto">
+            Discover exquisite couture fashion crafted with precision and passion. Located in the heart of Pune, we bring you timeless elegance and contemporary sophistication.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button 
+              onClick={() => scrollToSection('gallery')}
+              className="gold-gradient text-charcoal px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg transition-all transform hover:scale-105"
+              data-testid="button-explore-collection"
+            >
+              Explore Collection
+            </button>
+            <button 
+              onClick={() => scrollToSection('contact')}
+              className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-burgundy transition-all"
+              data-testid="button-visit-boutique"
+            >
+              Visit Our Boutique
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
