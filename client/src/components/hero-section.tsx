@@ -1,3 +1,5 @@
+import backgroundImage from "@assets/envato-labs-ai-fec6c1a1-56b5-4fd1-a6cd-c19586a39b13_1755245788902.jpg";
+
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -11,7 +13,7 @@ export default function HeroSection() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat" 
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1583391733956-6c78276477e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"
+          backgroundImage: `url(${backgroundImage})`
         }}
       >
         <div className="absolute inset-0 bg-burgundy/40"></div>
