@@ -43,7 +43,7 @@ export default function HeroSection() {
               className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-burgundy transition-all"
               data-testid="button-visit-boutique"
             >
-              Visit Our Shop
+              Visit Our Store
             </button>
           </div>
         </div>
